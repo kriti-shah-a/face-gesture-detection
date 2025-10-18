@@ -1,0 +1,47 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.so
+
+# ---- Virtual Environment ----
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ---- Pip Packages ----
+# Prevents accidentally committing site-packages or installed dependencies
+lib/
+Lib/
+Scripts/
+Include/
+bin/
+pyvenv.cfg
+
+# ---- VSCode ----
+.vscode/
+.history/
+*.code-workspace
+
+# ---- Logs and caches ----
+*.log
+*.pot
+*.pyc
+.DS_Store
+Thumbs.db
+
+# ---- Jupyter / IPython ----
+.ipynb_checkpoints/
+*.ipynb
+
+# ---- Environment Files ----
+.env
+.env.*
+*.json
+*.pkl
+
+# ---- OS Specific ----
+.DS_Store
+.idea/
